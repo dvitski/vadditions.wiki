@@ -1,1 +1,1 @@
-`- Want to find out even more information about Vadditions? [Click here!](https://vadditions-datapack.wikia.com)`
+- Want to find out even more information about Vadditions? [Click here!](https://vadditions-datapack.wikia.com)
