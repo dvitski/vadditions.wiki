@@ -8,7 +8,6 @@ Vadditions is a Minecraft datapack, now containing 50+ features, which aims to k
 * [[Installation]]
 * [[FAQ]]
 * [[Help]]
-* [[Features]]
 * [Daniel Orr Productions Discord Server](https://discord.gg/73MD73f)
 * [Andante's Community Discord Server](https://discord.gg/Q6qEWRs)
 
