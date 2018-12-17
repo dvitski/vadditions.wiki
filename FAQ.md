@@ -14,7 +14,7 @@ Here's a list of items' reasons:
 - Dropper/Dispenser/Furnace  
   - Droppers and dispensers have a new feature now (custom crafting), and I thought how to get them was pretty incoherent with their new usage. To combat this, I changed their recipe to requiring iron ingots in certain positions, leaving redstone in only the dispenser recipe. Contrary to this FAQ question's title, the recipes aren't that harder now. On the topic of the furnace recipe, I've always thought that having a block to cook food, turn clay into bricks, and now that in the future more furnace recipes with Vadditions are going to come, it should be slightly more expensive to craft this magical block. I think adding iron into the mix is fair. Additionally, they all have their own new textures to fit the recipes.
 
-### '<u>Andante-Related Questions</u>'
+### <u>Andante-Related Questions</u>
 
 #### 'What's your real name?'
 Dan, though my grandparents call me Danny :D `Never call me Danny`
