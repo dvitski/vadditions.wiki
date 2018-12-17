@@ -17,7 +17,7 @@ Vadditions is a Minecraft datapack, now containing 50+ features, which aims to k
 <tr valign="top"><td style="margin-left:10px;">
 | [[Features]]
 
-- Release v1.0 for Minecraft 1.13+ has been released! Visit the [[Downloads and Installation]] page to play!
+- Release v1.0 for Minecraft 1.13+ has been released!
 </td>
 </tr>
 </table>
