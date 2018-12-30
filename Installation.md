@@ -2,7 +2,7 @@
 - Create a new world before installing Vadditions
 - If you are installing Vadditions into an existing world, please be aware that this process is irreversible due to world generation mechanics.
 - Head over to the [releases section](https://github.com/AndanteDevs/vadditions/releases)
-- Click on 'Source code (zip)' (recommended) or 'Source code (tar.gz)', depending on your preference
+- Clicking `Source code (zip)` or `Source code (tar.gz)` will generate and download a file based on the current release
 - 'Unzip' the file
 - Move `Vadditions Resources`  into your                 `resourcepacks` folder
 - Move `Vadditions Data`       into your desired world's `datapacks`     folder
