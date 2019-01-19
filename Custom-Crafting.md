@@ -26,7 +26,7 @@ The compressor can be used to compress items into their counterparts, such as gr
 ![Advanced Crafter Recipe](https://i.imgur.com/SaiUsHy.png)
 ##### Retfarcnu (Uncrafter)
 ![Retfarcnu (Uncrafter) Recipe](https://i.imgur.com/EvMZlA2.png)
-##### Smeltery
+##### Smeltery (in a machine crafter)
 ![Smeltery Recipe](https://i.imgur.com/4J7fBU8.png)
 ##### Compressor
 ![Compressor Recipe](https://i.imgur.com/pfmHrIz.png)
