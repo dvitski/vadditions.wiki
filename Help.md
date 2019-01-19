@@ -10,15 +10,25 @@
 [[Download versions prior to v3.3.0-r]](http://www.mediafire.com/folder/38pgu1zgjqih0/Vadditions)  
 [[Vadditions Videos]](https://www.youtube.com/playlist?list=PLrIYFRa7tfGoo-n180mdwr4an-1BA71o5)
 
-## Useful Commands
-##### `give @s minecraft:stick{process:"vadditions:<item>"}`  
-Replace `<item>` with the respective item id to get a Vadditions item, run the command and then hold the given item. `minecraft:stick` can be any item. Be aware of the fact that if you use any item that has an altered cooldown then your cooldown for all items will glitch to be that item's cooldown plus whatever item you are holding otherwise.
+Here you can find out about what codes and abbreviations mean!
 
-## Item IDs
-- **Cactuthorn** `vadditions:cactuthorn`
-- **Hellstone** `vadditions:hellstone`
-- **Insane Homing Device** `vadditions:ihd`
-- **Natura** `vadditions:natura`
+## Build Number
+**v MaR . MiR . P . Pe-E**  
+e.g. **v1.2.3.4-r**
+- **v** *Version* `Will always stay the same`
+- **MaR** *Major release* `Seldom used, usually during a total revamp`
+- **MiR** *Minor release* `Used on a large feature change`
+- **P** *Patch* `Used with minor edits such as typos and performance improvements`
+- **Pe** *Patch edit* `Used if a mistake was made in a patch`
+- **-E** *Release note* `See below`
+
+## What do releases mean?
+### Release Notes
+- **-r** *release build* `Stable`
+- **-pre** *pre-release build* `Relatively stable, bugs expected`
+- **-b** *beta build* `Unstable`
+- **-a** *alpha build* `Extremely unstable`
+- **-w** *change to the website view* `GitHub`
 
 ## Frequently Asked Questions
 Hello there! My name is Andante, the creator of Vadditions, you can call me Dan, and welcome to the Vadditions FAQ page! Here I will be commenting on many questions the community has, whether it be about adding certain features, why I did add certain features and other general questions. Leave any questions you may have in the comments of this page to be answered.
