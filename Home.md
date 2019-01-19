@@ -12,10 +12,5 @@ Vadditions is a Minecraft data pack, now containing 80+ new features, which aims
   - [Installation](https://github.com/AndanteDevs/vadditions/wiki/Help#installing-vadditions)
   - [What Do Releases Mean?](https://github.com/AndanteDevs/vadditions/wiki/Help#what-do-releases-mean)
   - [FAQ](https://github.com/AndanteDevs/vadditions/wiki/Help#frequently-asked-questions)
-
-## Quick Links
-- [GitHub.io Wiki (WIP)](https://vadditions.github.io)
-- [Installation](https://github.com/AndanteDevs/vadditions/wiki/Help#installing-vadditions)
-- [FAQ](https://github.com/AndanteDevs/vadditions/wiki/Help#frequently-asked-questions)
-- [Help](https://github.com/AndanteDevs/vadditions/wiki/Help)
 - [Andante's Community Discord Server](https://discord.gg/Q6qEWRs)
+- [GitHub.io Wiki (WIP)](https://vadditions.github.io)
