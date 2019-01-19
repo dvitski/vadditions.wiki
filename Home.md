@@ -5,7 +5,7 @@ Hello there and welcome to the Vadditions wiki page! Here you can find out all o
 Vadditions is a Minecraft data pack, now containing 80+ new features, which aims to add as many things to the game as possible while keeping the game feeling as vanilla as possible. It adds custom crafters, items, weapons, advancements, recipes, loot tables, mobs: basically anything you can think of! So [download it, install it](https://vadditions.github.io/installation) and have fun!
 
 ## Quick Links
-- [GitHub.io Wiki](https://vadditions.github.io)
+- [GitHub.io Wiki (WIP)](https://vadditions.github.io)
 - [[Installation]]
 - [FAQ](https://github.com/AndanteDevs/vadditions/wiki/Help#frequently-asked-questions)
 - [[Help]]
