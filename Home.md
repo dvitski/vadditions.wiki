@@ -1,8 +1,16 @@
-## Welcome to the Vadditions Data Pack Wiki
-Hello there and welcome to the Vadditions wiki page! Here you can find out all of the information, tips and tricks for the Vadditions Minecraft data pack. There are also [downloads links](https://github.com/AndanteDevs/vadditions/releases) and tutorials for the pack.
-
-## About the pack
+## About
 Vadditions is a Minecraft data pack, now containing 80+ new features, which aims to add as many things to the game as possible while keeping the game feeling as vanilla as possible. It adds custom crafters, items, weapons, advancements, recipes, loot tables, mobs: basically anything you can think of! So [download it, install it](https://github.com/AndanteDevs/vadditions/wiki/Help#installing-vadditions) and have fun!
+
+## Contents
+- Features
+  - [Custom Crafting](https://github.com/AndanteDevs/vadditions/wiki/Custom-Crafting)
+  - Machines
+    - [Bonsai Pots](https://github.com/AndanteDevs/vadditions/wiki/Bonsai-Pots)
+    - [Sand Extractors](https://github.com/AndanteDevs/vadditions/wiki/Sand-Extractors)
+- [Help](https://github.com/AndanteDevs/vadditions/wiki/Help)
+  - [Installation](https://github.com/AndanteDevs/vadditions/wiki/Help#installing-vadditions)
+  - [What Do Releases Mean?](https://github.com/AndanteDevs/vadditions/wiki/Help#what-do-releases-mean)
+  - [FAQ](https://github.com/AndanteDevs/vadditions/wiki/Help#frequently-asked-questions)
 
 ## Quick Links
 - [GitHub.io Wiki (WIP)](https://vadditions.github.io)
