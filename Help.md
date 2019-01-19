@@ -10,9 +10,8 @@
 [[Download versions prior to v3.3.0-r]](http://www.mediafire.com/folder/38pgu1zgjqih0/Vadditions)  
 [[Vadditions Videos]](https://www.youtube.com/playlist?list=PLrIYFRa7tfGoo-n180mdwr4an-1BA71o5)
 
-Here you can find out about what codes and abbreviations mean!
-
-## Build Number
+## What do releases mean?
+### Build Number
 **v MaR . MiR . P . Pe-E**  
 e.g. **v1.2.3.4-r**
 - **v** *Version* `Will always stay the same`
@@ -21,8 +20,6 @@ e.g. **v1.2.3.4-r**
 - **P** *Patch* `Used with minor edits such as typos and performance improvements`
 - **Pe** *Patch edit* `Used if a mistake was made in a patch`
 - **-E** *Release note* `See below`
-
-## What do releases mean?
 ### Release Notes
 - **-r** *release build* `Stable`
 - **-pre** *pre-release build* `Relatively stable, bugs expected`
