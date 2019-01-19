@@ -8,6 +8,7 @@ Vadditions is a Minecraft data pack, now containing 80+ new features, which aims
     - [Bonsai Pots](https://github.com/AndanteDevs/vadditions/wiki/Bonsai-Pots)
     - [Sand Extractors](https://github.com/AndanteDevs/vadditions/wiki/Sand-Extractors)
     - [Lasers](https://github.com/AndanteDevs/vadditions/wiki/Lasers)
+  - [Miscellaneous](https://github.com/AndanteDevs/vadditions/wiki/Miscellaneous-Features)
 - [Help](https://github.com/AndanteDevs/vadditions/wiki/Help)
   - [Installation](https://github.com/AndanteDevs/vadditions/wiki/Help#installing-vadditions)
   - [What Do Releases Mean?](https://github.com/AndanteDevs/vadditions/wiki/Help#what-do-releases-mean)
